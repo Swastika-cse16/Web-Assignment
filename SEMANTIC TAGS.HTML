@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Semantic HTML Webpage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        header, nav, section, article, aside, footer {
+            padding: 15px;
+            border: 1px solid #e66868;
+            margin: 10px;
+        }
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            display: flex;
+        }
+        section {
+            flex: 3;
+        }
+        aside {
+            flex: 1;
+            background-color: #ddc7c7;
+        }
+        footer {
+            text-align: center;
+            background-color: #cad6e6;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Semantic Web Page</h1>
+        <p>Using HTML5 semantic elements</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Main Content Area -->
+    <div class="container">
+
+        <!-- Section -->
+        <section>
+            <h2>Main Section</h2>
+
+            <!-- Article -->
+            <article>
+                <h3>Article 1</h3>
+                <p>
+                    This article contains information about HTML semantic elements.
+                    Semantic elements clearly describe their meaning to both browsers
+                    and developers.
+                </p>
+            </article>
+
+            <article>
+                <h3>Article 2</h3>
+                <p>
+                    Examples of semantic elements include header, nav, section,
+                    article, aside, and footer.
+                </p>
+            </article>
+        </section>
+
+        <!-- Aside -->
+        <aside>
+            <h3>Aside Content</h3>
+            <p>
+                This area contains related information, links, or advertisements.
+            </p>
+        </aside>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 My Website | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
